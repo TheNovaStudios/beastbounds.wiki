@@ -11,6 +11,7 @@ Welcome to the official wiki for **BeastBounds**.
 - [New Tools](Tools)
 - [Mob Drops](Mob-Drops)
 - [New Blocks](Blocks)
+- [New Armors](Armors)
 - [Advancements](Advancements)
 - [Changelog](Changelog)
 - [FAQ](FAQ)
