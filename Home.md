@@ -2,6 +2,8 @@
 
 _Unleash The Creatures Lost To Time_
 
+![Banner](https://raw.githubusercontent.com/TheNovaStudios/beastbounds/refs/heads/main/banner-2.png)
+
 Welcome to the official wiki for **BeastBounds**.
 
 ## 📖 Contents
