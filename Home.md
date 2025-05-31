@@ -10,6 +10,7 @@ Welcome to the official wiki for **BeastBounds**.
 - [New Mobs](Mobs)
 - [New Tools](Tools)
 - [Mob Drops](Mob-Drops)
+- [New Blocks](Blocks)
 - [Advancements](Advancements)
 - [Changelog](Changelog)
 - [FAQ](FAQ)
