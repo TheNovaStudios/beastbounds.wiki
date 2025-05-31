@@ -4,4 +4,4 @@ The Soulfire Arrow is a projectile which when hits an entity, sets the entity to
 ---
 
 ### Crafting
-4 Soulfire Arrow can be crafted using a Soul Ember surrounded by 4 Arrows.
+4 Soulfire Arrows can be crafted using a Soul Ember surrounded by 4 Arrows.
