@@ -1,6 +1,6 @@
 # Blazeling
 
-The Nether's blue-flamed terrors are smaller than their blaze cousins but far more cunning. Blazelings dance through lava flows, their searing azure flames temporarily blinding victims before moving in for the kill
+The Nether's blue-flamed terrors are smaller than their blaze cousins but far more cunning. Blazelings dance through lava flows, their searing azure flames temporarily blinding victims before moving in for the kill.
 
 ---
 
