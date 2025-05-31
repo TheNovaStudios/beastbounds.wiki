@@ -1,5 +1,5 @@
 # Deep Sea Angler
-The howling winds of icy peaks sometimes carry more than snow - they bear the clattering footsteps of these frozen warriors. Encased in glacial armor that crackles with every movement, Frost Revenants spread winter's touch with each swing of their spectral weapons, turning the very terrain against those who would disturb their eternal watch.
+Light means safety in the ocean's depths - until it doesn't. Deep Sea Anglers dangle their bioluminescent lures like undersea will-o'-wisps, drawing curious swimmers into striking range.
 
 ---
 
