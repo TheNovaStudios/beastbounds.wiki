@@ -1,6 +1,6 @@
 # 👹 New Mobs
 
-MyMod introduces 10 new mobs, most of them hostile. Each has unique behaviors and drops.
+BeastBounds introduces 10 new mobs, most of them hostile. Each has unique behaviors and drops.
 
 | Mob Name     | Type     | Spawn Biomes     | Special Abilities     |
 |--------------|----------|------------------|------------------------|
