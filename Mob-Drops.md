@@ -11,4 +11,4 @@ BeastBounds introduces 7 new Tools.
 | Cursed Relic | [Hollow Husk](Hollow-Husk) |
 | Soul Ember | [Blazeling](Blazeling) |
 | Fume Gem | [Fume Stalker](Fume-Stalker) |
-
+| Angler Bulb Shard | [Deep Sea Angler](Deep-Sea-Angler) |
