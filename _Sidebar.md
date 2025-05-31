@@ -24,6 +24,7 @@
 - [Drops](Drops)
 - [Blocks](Blocks)
   - [Angler Bulb](Angler-Bulb)
+- [Armors](Armors)
 - [Advancements](Advancements)
 - [Changelog](Changelog)
 - [FAQ](FAQ)
