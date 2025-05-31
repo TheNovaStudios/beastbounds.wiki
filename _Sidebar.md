@@ -21,7 +21,7 @@
   - [Fume Arrow](Fume-Arrow)
   - [Soulfire Arrow](Soulfire-Arrow)
   - [Frostbite Arrow](Frostbite-Arrow)
-- [Drops](Drops)
+- [Drops](Mob-Drops)
 - [Blocks](Blocks)
   - [Angler Bulb](Angler-Bulb)
 - [Armors](Armors)
