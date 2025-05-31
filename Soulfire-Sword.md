@@ -4,4 +4,4 @@ The Soulfire Sword is a weapon which when used to hit an entity, sets the entity
 ---
 
 ### Crafting
-The Cursed Dagger can be crafted using a Stick and two Soul Ember.
+The Soulfire Sword can be crafted using a Stick and two Soul Ember.
