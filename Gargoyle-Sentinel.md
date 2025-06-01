@@ -22,5 +22,5 @@ Gargoyle Sentinel drops Petrified Wing.
 ### Tips For Killing/Avoiding
 - They deal a lot of Damage. If you are low on health, don't look away.
 - It only moves when you don't look at it.
-- It doesn't get hurt when tried to unless you are using a Pickaxe.
+- It doesn't get damage when tried to, unless you are using a Pickaxe.
 - Using a Pickaxe breaks the Gargoyle Sentinel down.
